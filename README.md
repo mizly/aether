@@ -49,6 +49,7 @@ To contribute to language packs, see the [`translations/`](translations/) direct
 
 | Locale | Covered | Percentage |
 | --- | ---: | ---: |
+| `ckb_iq` | 759/770 | 98.6% |
 | `jp_jp` | 303/770 | 39.4% |
 | `pr_us` | 253/770 | 32.9% |
 | `pt_pt` | 477/770 | 61.9% |
